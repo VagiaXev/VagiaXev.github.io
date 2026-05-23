@@ -1,0 +1,185 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Data Analytics Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="index.html" class="logo"><strong>DATA ANALYTICS</strong> <span>PORTFOLIO</span></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="#one">About Me</a></li>
+							<li><a href="#two">Projects</a></li>
+							<li><a href="#footer">Contact</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main" class="alt">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h1>Project 1: Databases </h1>
+										<h2>Designing a Data Model for an Accommodation Booking Platform</h2>
+									</header>
+								
+									<span class="image main">
+									<img src="images/databases.jpg" alt="Temp Text" width="350" height="500" /></span>
+									
+									<p></p>
+								
+									<h3>The Problem/Opportunity:</h3>
+									<p>Online accommodation platforms require a well-structured database to efficiently manage users, 
+									hosts, listings, bookings, and reviews. Poor data modeling can lead to 
+									inconsistent data, limited scalability, and inefficient querying.</p>
+									
+									<p>This project focuses on designing both a logical and physical data model for an accommodation booking platform, 
+									with the goal of:</p>
+									
+									<ul>
+										<li>Structuring complex relationships between users, hosts, properties, and bookings</li>
+										<li>Ensuring data consistency and scalability</li>
+										<li>Creating a solid foundation for future analytics and reporting</li>
+									</ul>
+									
+									<p>The key stakeholders include:</p>
+									
+									<ul>
+										<li>Platform owners (business performance & scalability)</li>
+										<li>Hosts (property management & visibility)</li>
+										<li>Users (booking experience)</li>
+									</ul>
+						
+								    <h4> Key Insights: </h4>
+											
+												<h4>Data Structure Analysis</h4>
+												<li><p><b>Entity: Accommodation</b></p></li>
+												
+												<ul>
+													<li>Each accommodation contains detailed attributes such as price per night, location (latitude/longitude), 
+													property type, and capacity (beds, bathrooms, max guests)</li>
+													<li>A 1:N relationship exists between Host and Accommodation (one host can manage multiple listings)</li>
+													<li>Structuring location as coordinates enables future geospatial analysis</li>
+												</ul>	
+												<li><p><b>Entity: Host</b></p></li>
+												
+												<ul>
+													<li>Hosts include attributes like registration date, location, and response rate</li>
+													<li>A 1:N relationship relationship exists between Hosts and Confirmation Types</li>
+													<li>This requires an intermediate table in the physical model to ensure normalization</li>
+												</ul>	
+												
+												<h4>Relationship Modeling</h4>
+												<li><p><b>Entity: Booking</b></p></li>
+												
+												<ul>
+													<li>Bookings connect Users and Accommodations</li>
+													<li>Includes key attributes such as booking date and duration</li>
+													<li>This forms a bridge entity that resolves a many-to-many relationship:</li>
+													<ul>
+													<li>One user → many bookings</li>
+													<li>One accommodation → many bookings</li>
+												</ul>	
+												</ul>	
+												<li><p><b>Entity: Review</b></p></li>
+												
+												<ul>
+													<li>Reviews are linked only to accommodations (not users), simplifying the model</li>
+													<li>This design reflects real-world scenarios where reviews may come from external or anonymous users</li>
+													<li>Each review includes:</li>
+													<ul>
+													<li>Rating (0–5)</li>
+													<li>Date</li>
+													<li>Reviewer name and country</li>
+												</ul>	
+												</ul>	
+												
+									<h3>The Outcome:</h3>
+									<p>This project resulted in the design of both a logical and physical database model 
+									for an accommodation booking platform.</p>
+									<ul>
+													<li>The logical model provided a clear representation of entities, attributes, and relationships without technical complexity.</li>
+													<li>The physical model translated this into implementable database tables, including:</li>
+													<ul>
+													<li>Primary keys and foreign keys</li>
+													<li>Data types</li>
+													<li>Resolution of many-to-many relationships through intermediate tables</li>
+												</ul>	
+												</ul>				
+												 <ul>
+													<li>The final schema ensures:</li>
+													<ul>
+													<li>Data integrity through proper relational structure</li>
+													<li>Scalability for handling multiple users, hosts, and bookings</li>
+													<li>Flexibility for future analytics use cases such as pricing optimization, user behavior analysis, 
+													and review insights</li>
+												</ul>	
+												</ul>	
+												
+									<p>Overall, this project demonstrates the ability to design structured, scalable data models that support both operational systems and 
+									analytical workflows.</p>
+									
+									<h4>Tools & Technologies</h4>
+									
+									</ul>
+										<li>DB Designer (data modeling)</li>
+										<li>SQL (schema design & relationships)</li>	
+									</ul>	
+									
+									<p></p>
+									
+								<ul class="actions">
+									     <li><a href="https://github.com/VagiaXev/accommodation-booking-data-model" class="button next">See Code Here</a></li>
+									     <li><a href="https://github.com/VagiaXev/accommodation-booking-data-model/tree/main/presentation" class="button next"> See Insights Here</a></li>
+								     </ul>
+								</div>
+							</section>
+
+					</div>			
+
+	<!-- Footer -->
+		<footer id="footer">
+				<div class="inner">
+					<ul class="icons">
+						<li><a  href="https://github.com/VagiaXev" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+						<li><a  href="https://www.linkedin.com/in/vagia-xevgeni/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a  href="mailto:vagiaxevgeni@outlook.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
+					</ul>
+					<ul class="copyright">
+						<li>&copy; Porfolio</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+		</footer>
+
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

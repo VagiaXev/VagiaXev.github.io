@@ -1,0 +1,284 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Data Analytics Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="index.html" class="logo"><strong>DATA ANALYTICS</strong> <span>PORTFOLIO</span></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="#one">About Me</a></li>
+							<li><a href="#two">Projects</a></li>
+							<li><a href="#footer">Contact</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main" class="alt">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h1>Project 3: Data Warehouses </h1>
+										<h2>Building and Exploring an Airbnb Data Warehouse for Analytics & Data Understanding</h2>
+									</header>
+								
+									<span class="image main">
+									<img src="images/data_warehouse.jpg" alt="Temp Text" width="350" height="500" /></span>
+									
+									<p></p>
+								
+									<h3>The Problem/Opportunity:</h3>
+									<p>Organizations often store operational data in raw CSV files 
+									without a clear analytical structure. While this data contains valuable business information, it becomes difficult 
+									to query, analyze, and scale for reporting purposes when it lacks proper modeling and relationships.</p>
+									
+									<p>In this project, the goal was to transform raw 
+									Airbnb datasets into a structured and reliable Data Warehouse that supports analytics, SQL exploration, and future reporting 
+									needs.</p>
+									
+									<p>The project focused on:</p>
+									
+									<ul>
+										<li>Building a clean and organized Airbnb Data Warehouse</li>
+										<li>Understanding and implementing Fact and Dimension table architecture</li>
+										<li>Ensuring data consistency, integrity, and scalability</li>
+										<li>Creating a strong analytical foundation for future dashboards and reporting</li>
+										<li>Practicing SQL development, data modeling, and business-oriented querying</li>
+									</ul>		
+									
+									<p>The key stakeholders include:</p>
+									
+									<ul>
+										<li>Data teams (data architecture & modeling)</li>
+										<li>Business stakeholders (analytics & reporting)</li>
+										<li>New analysts and team members (learning SQL & understanding Data Warehousing concepts)</li>
+									</ul>
+								
+									<h4></h4>
+									<p></p>
+								
+									<h4></h4>
+									<p></p>
+						
+								    <h4> Key Insights: </h4>
+											
+												<h4>Database Setup & Data Preparation</h4>
+												<ul>
+													<li>Created a dedicated database called Greek Airbnb </li>
+													<li>Configured the database collation to Greek_CI_AI to properly support Greek characters and text </li>
+													<li>Imported raw CSV datasets into SQL Server Management Studio (SSMS):
+														<ul>
+															<li>Listings data </li>
+															<li>Calendar/Bookings data </li>
+															<li>Reviews data </li>
+														</ul>
+													</li>
+													<li>Built the Stage layer tables: 
+														<ul>
+															<li>ListingsStage </li>
+															<li>BookingsStage </li>
+															<li>ReviewsStage </li>
+														</ul>
+													</li>
+													<li>Standardized and validated data types for all columns using the provided data dictionary </li>
+													<li>Prepared the raw datasets for Data Warehouse transformation and loading </li>
+												</ul>								
+												
+												<h4>Data Cleaning & Quality Checks</h4>
+													<li>Performed duplicate checks on key identifiers using: </li>
+													<ul>
+															<li>COUNT() </li>
+															<li>COUNT(DISTINCT ...) </li>
+													</ul>
+													<li>Applied deduplication logic in the final Fact and Dimension tables using: </li>
+													<ul>
+															<li>ROW_NUMBER() </li>
+															<li>Common Table Expressions (CTEs) </li>
+													</ul>
+													<li>Maintained raw data integrity in Stage tables while cleaning data during Data Warehouse loading </li>
+													<li>Ensured consistency between related entities and transactional records </li>
+													<p></p>
+												<h4>Data Warehouse Architecture</h4>
+												<p>Designed and implemented a simple
+												analytical Data Warehouse structure by separating data into:</p>	
+												<h5>Dimension Tables</h5>
+													<li>Created Dimension tables to store descriptive business information, including: </li>
+													<ul>
+													    <li>Property information </li>
+														<li>Property types </li>
+														<li>Room types </li>
+														<li>Host details </li>
+														<li>Locations and neighborhoods </li>
+														<li>Review-related attributes </li>
+													</ul>
+													<li>Used: </li>
+													<ul>
+														<li>Primary Keys </li>
+														<li>IDENTITY(1,1) surrogate keys where necessary </li>
+													</ul>							
+												
+												<h5>Fact Tables</h5>
+												<li>Created Fact tables to store measurable business events and transactional data such as: </li>
+												<ul>
+													<li>Bookings and availability </li>
+													<li>Pricing information </li>		
+													<li>Review activity </li>													
+												</ul>	
+												<li>Established relationships between Facts and Dimensions through Foreign Keys to support analytical queries and reporting. </li>
+                                                <p></p>
+
+
+												<h4>Data Integrity & Constraints</h4>
+													<li>Implemented multiple database constraints to ensure reliability and consistency: </li>
+													<ul>
+															<li>Primary Keys for all Dimension and Fact tables </li>
+															<li>Foreign Key relationships between Fact and Dimension tables </li>
+															<li>NOT NULL constraints for ID columns </li>
+															<li>Referential integrity between related tables </li>
+															<li>Structured schema aligned with Data Warehouse best practices </li>
+													</ul>
+													
+													<h4>Bus Matrix & Schema Design</h4>
+													<li>Designed a Bus Matrix to document the relationships between Fact and Dimension tables </li>
+													<li>Organized the analytical structure for easier scalability and future reporting </li>
+													<li>Documented table schemas, columns, and data types using Data Warehouse schema templates </li>
+													
+													<p></p>
+													<h4>SQL Analysis & Business Exploration</h4>
+													<p>Developed analytical SQL queries combining Fact and 
+													Dimension tables to generate business insights and validate the Data Warehouse structure.</p>
+													<p>Examples of analysis included:</p>
+											        <h5>Supply & Inventory Analysis</h5>
+													<li>Total number of listings </li>
+													<li>Number of unique hosts </li>
+													<li>Property distribution by type </li>
+													<p></p>
+													
+													<h5>Geographical Insights</h5>
+													<li>Listings by neighborhood </li>
+													<li>Distribution of properties across locations </li>
+													<li>High-demand areas based on bookings and reviews </li>
+													<p></p>
+													
+													<h5>Pricing Analysis</h5>
+													<li>Average price per neighborhood </li>
+													<li>High-value listings and premium locations </li>
+													<li>Property types with the highest average prices </li>
+													<p></p>
+													
+													<h5>Demand & Booking Trends</h5>
+													<li>Booking activity by property type </li>
+													<li>Availability analysis </li>
+													<li>Listings with low or no engagement </li>
+													<p></p>
+													
+													<h5>Review & Engagement Analysis</h5>
+													<li>Most reviewed room types </li>
+													<li>Review activity by location </li>
+													<li>Listings without reviews </li>
+													<p></p>
+													
+													<h5>Advanced SQL Practice</h5>
+													<li>Multi-table joins between Fact and Dimension tables </li>
+													<li>Aggregations and grouping </li>
+													<li>Subqueries and filtering </li>
+													<li>Data exploration using business-focused SQL logic </li>
+													<p></p>												
+											
+												<h3>The Outcome:</h3>
+									<p>This project resulted in a fully functional 
+									Airbnb Data Warehouse designed for analytics, learning, and scalable reporting.</p>
+									
+									<p>The final solution successfully:</p>
+													<li>Transformed raw CSV files into a structured analytical database </li>
+													<li>Applied Data Warehouse principles using Fact and Dimension modeling</li>
+													<li>Improved data quality through validation, constraints, and deduplication</li>
+													<li>Created reliable relationships between business entities</li>	
+													<li>Enabled analytical querying across multiple business areas</li>
+													<li>Built a strong foundation for future dashboards and BI reporting</li>													
+									<p></p>	
+									<p>The project demonstrates practical experience in:</p>	 	
+													<li>SQL development </li>
+													<li>Data cleaning and transformation</li>
+													<li>Data modeling and Warehousing concepts</li>
+													<li>Fact & Dimension architecture</li>	
+													<li>Relational database design</li>
+													<li>Business-oriented data analysis</li>			 
+													
+									<p></p>	
+									<p>Overall, this project combines core Data Engineering fundamentals with analytical 
+									thinking to create a scalable and business-ready Data Warehouse solution.</p>									
+
+									<h4>Tools & Technologies</h4>
+									
+												<ul>
+													<li>SQL Server Management Studio (SSMS)</li>
+													<li>SQL</li>	
+													<ul>
+														<li>Data Cleaning </li>
+														<li>Data Transformation </li>		
+														<li>Data Modeling </li>	
+														<li>Data Warehousing </li>	
+														<li>Query Development </li>
+													</ul>	
+													<li>CSV data sources</li>	
+													<li>Relational Database Design</li>
+													<li>Fact & Dimension Modeling</li>
+													<li>Bus Matrix Design</li>
+												</ul>		
+												<p></p>												
+								<ul class="actions">
+									     <li><a href="https://github.com/VagiaXev/airbnb-data-warehouse" class="button next">See Code Here</a></li>
+										 <li><a href="https://github.com/VagiaXev/airbnb-data-warehouse/tree/main/data_warehouse_presentation_ppt" class="button next"> See Insights Here</a></li>
+								     </ul>
+								</div>
+							</section>
+					</div>			
+
+	<!-- Footer -->
+		<footer id="footer">
+				<div class="inner">
+					<ul class="icons">
+						<li><a  href="https://github.com/VagiaXev" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+						<li><a  href="https://www.linkedin.com/in/vagia-xevgeni/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a  href="mailto:vagiaxevgeni@outlook.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
+					</ul>
+					<ul class="copyright">
+						<li>&copy; Porfolio</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+		</footer>
+
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

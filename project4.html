@@ -1,0 +1,533 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Data Analytics Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="index.html" class="logo"><strong>DATA ANALYTICS</strong> <span>PORTFOLIO</span></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="#one">About Me</a></li>
+							<li><a href="#two">Projects</a></li>
+							<li><a href="#footer">Contact</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main" class="alt">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h1>Project 4: Business Intelligence & Data Visualization </h1>
+										<h2>Building an Airbnb Analytics Dashboard & Data Model for Business Decision-Making</h2>
+									</header>
+								
+									<span class="image main">
+									<img src="images/data_visualization_power_bi.jpg" alt="Temp Text" width="350" height="500" /></span>
+									
+									<p></p>
+								
+									<h3>The Problem/Opportunity:</h3>
+									<p>A company considering the acquisition of 
+									Airbnb required a complete analytical solution that would allow stakeholders to better understand the platform’s 
+									operational performance, pricing behavior, booking activity, and customer engagement.</p>
+									
+									<p>To support strategic decision-making, the organization needed:</p>
+									
+									<ul>
+										<li>Clean and reliable datasets</li>
+										<li>A structured analytical data model/li>
+										<li>Interactive dashboards and reports</li>
+										<li>Clear business insights accessible to non-technical stakeholders</li>
+									</ul>		
+									
+									<p>The project focused not only on dashboard development, but also on the 
+									full preparation of the analytical environment, including:</p>
+									
+									<ul>
+										<li>Data loading and validation </li>
+										<li>Data cleaning and transformation </li>
+										<li>Data modeling using Fact & Dimension tables </li>
+										<li>Relationship management </li>
+										<li>Cross-validation and data reliability checks </li>
+										<li>Interactive dashboard creation and storytelling </li>
+									</ul>
+									
+									<p>The dashboard was designed to 
+									answer key business questions such as:</p>
+									
+									<ul>
+										<li>Which hosts and listings perform the best? </li>
+										<li>Which locations show the highest demand? </li>
+										<li>What are the average rental prices and booking trends over time? </li>
+										<li>Which opportunities or operational risks can be identified from the data? </li>
+										<li>How do reviews, bookings, pricing, and host activity evolve over time? </li>
+									</ul>
+									
+									<p>A major focus was placed on usability 
+									and storytelling so that stakeholders could quickly understand the business performance and make informed decisions.</p>
+									
+									<p>The key stakeholders include:</p>
+									
+									<ul>
+										<li>Executive stakeholders and decision-makers </li>
+										<li>Strategy and operations teams </li>
+										<li>Pricing and performance teams </li>
+										<li>Data analysts and BI teams </li>
+									</ul>
+
+									<h4></h4>
+									<p></p>
+								
+									<h4></h4>
+									<p></p>
+						
+								    <h4> Key Insights: </h4>
+											
+												<h4>Data Loading & Initial Exploration</h4>
+												<ul>
+													<li>Loaded Airbnb datasets from CSV files and Data Warehouse tables into Power BI </li>
+													<li>Imported data related to::
+														<ul>
+															<li>Listings </li>
+															<li>Hosts </li>
+															<li>Reviews </li>
+															<li>Bookings </li>
+														</ul>
+													</li>
+													<li>Opened and managed transformations through Power Query </li>
+													<li>Explored datasets to identify: 
+														<ul>
+															<li>Missing values </li>
+															<li>Incorrect data types </li>
+															<li>Formatting inconsistencies </li>
+															<li>Outliers and data quality issues </li>
+														</ul>
+													</li>
+													<li>Validated all data types using the provided data dictionary </li>
+													<li>Examples included: 
+														<ul>
+															<li>Numbers → Whole/Decimal </li>
+															<li>Dates → Date </li>
+															<li>Text fields → Text </li>
+														</ul>
+													</li>
+													<li>Additional preparation tasks included: 
+														<ul>
+															<li>Converting neighborhood names to proper Greek text format </li>
+															<li>Renaming columns into business-friendly naming conventions </li>
+															<li>Applying standardized prefixes such as: </li>
+															<ul>
+																<li>listing_* </li>
+																<li>host_* </li>
+																<li>review_* </li>
+																<li>booking_* </li>
+															</ul>
+															<li>This improved readability, maintainability, and model clarity. </li>
+														</ul>
+													</li>
+												</ul>								
+																				
+												<h4>Data Cleaning & Transformation</h4>
+													<p>Performed extensive cleaning and transformation processes in Power Query to ensure 
+													data reliability and analytical usability. </p>
+		
+												<h5>Missing Value Handling</h5>
+													<li>Applied different handling strategies depending on the data type: </li>
+													<ul>
+													    <li>Numerical Fields </li>
+														<ul>
+															<li>Avoided replacing missing prices or quantities with zero where 
+															it would distort business meaning </li>
+															<li>Used null handling or average-based imputation where appropriate </li>
+														</ul>
+														
+														 <li>Text Fields </li>
+														<ul>
+															<li>Standardized missing text values using: </li>
+															<ul>
+																<li>“Unknown” </li>
+																<li>“N/A” </li>
+															</ul>
+														</ul>
+														
+														<li>Date Fields </li>
+														<ul>
+															<li>Applied placeholder dates where necessary for consistency </li>
+														</ul>
+												<h5>Formatting & Type Transformations</h5>
+												<li>Cleaned columns containing symbols or formatting inconsistencies, such as: </li>
+												<ul>
+													<li>Currency symbols ($) </li>
+													<li>Percentages (%) </li>		
+													<li>Text-based numeric values </li>													
+												</ul>	
+												<li>Converted them into proper numeric formats for analytics and KPI calculations. </li>
+                                                <p></p>
+
+												<h4>Advanced Power Query Transformations</h4>
+		
+												<h5>Host Data Transformation (DimHost)</h5>
+													<li>Split host_location into: </li>
+													<ul>
+														<li>City </li>
+														<li>Country </li>
+													</ul>
+													
+													<li>Standardized inconsistent location naming conventions: </li>
+													<ul>
+														<li>Athens </li>
+														<li>Αθήνα </li>
+														<li>Athina </li>
+													</ul>
+													
+													<li>Used: </li>
+													<ul>
+														<li>Replace Values </li>
+														<li>Column Quality </li>
+														<li>Column Distribution </li>
+														<li>Column Profile </li>
+													</ul>
+													
+													<p>to identify 
+													and correct data inconsistencies and transformation errors.</p>
+														
+												<h5>Listing Information Transformation (DimListingInfo)</h5>
+												<p>Performed multiple business-focused transformations, including: </p>
+												<ul>
+													<li>Converted bathrooms_text into numeric values </li>
+													<ul>
+														<li>Example: </li>
+														<ul>
+															<li>“1 bath” → 1 </li>	
+															<li>“1.5 baths” → 1.5 </li>															
+														</ul>
+													</ul>												
+												</ul>	
+												<li>Renamed the field to bathrooms </li>
+												<li>Removed redundant columns </li>
+												<li>Applied business validation to: </li>
+												<ul>
+													<li>minimum_nights </li>	
+													<li>maximum_nights </li>															
+												</ul>
+												<li>Restricted unrealistic values above 365 days </li>
+                                                <p>Created calculated business metrics: </p>
+												<ul>
+													<li>Minimum Potential Profit </li>	
+													<li>Maximum Potential Profit </li>															
+												</ul>
+												 <p>using: </p>
+												 <ul>
+													<li>Price × Minimum Nights </li>	
+													<li>Price × Maximum Nights </li>															
+												</ul>
+
+												<h5>FactReviews & FactBookings Enhancements </h5>
+												<li>Merged booking-related availability data into review tables using Power Query Merge operations </li>													
+												<li>Used listing_id as the joining key </li>
+												<li>Applied additional validations for booking duration fields </li>
+												<p></p>
+												<h5>Binary Field Optimization</h5>
+												<p>Converted: </p>
+													<li>Yes/No </li>
+													<li>True/False </li>
+												<p> </p>
+												<p>fields into: </p>
+													<li>1/0 </li>
+												<p> </p>
+												<p>This improved: </p>
+													<li>Data model efficiency </li>
+													<li>KPI calculations </li>
+													<li>Compression and performance within Power BI </li>
+												<p> </p>
+													
+													
+												<h4>DimListingAmenities Creation</h4>
+												<p>Built a dedicated amenities dimension table for granular amenity analysis. </p>
+												<h5>Transformation Process</h5>
+													<li>Duplicated the listing table in Power Query </li>
+													<li>Kept only: </li>
+													<ul>
+														<li>listing_id </li>
+														<li>amenities </li>
+													</ul>
+													<li>Split amenity values into separate rows using delimiter-based normalization </li>
+													<li>Expanded amenities into one row per listing/amenity combination </li>
+													<p> </p>
+													<p> Performed additional cleaning:</p>
+													<li>Removed quotes and brackets </li>
+													<li>Applied trimming </li>
+													<li>Standardized formatting for consistency </li>
+													<p> </p>
+													<p> This enabled advanced amenity-based analysis such as:</p>
+													<li>Listings with WiFi </li>
+													<li>Most common amenities </li>
+													<li>Premium property feature analysis </li>
+													<p> </p>
+												
+												<h4>Calendar Table Development</h4>
+												<p>Created a dedicated Calendar table to support time intelligence and trend analysis. </p>
+													<li>Included: </li>
+													<ul>
+														<li>Year </li>
+														<li>Month </li>
+														<li>Quarter </li>
+														<li>Day </li>
+														<li>Month Name </li>
+													</ul>
+													<li>The calendar table enabled: </li>
+													<ul>
+														<li>Monthly booking analysis </li>
+														<li>Seasonal trend analysis </li>
+														<li>Time-based DAX calculations </li>
+														<li>Year-over-year comparisons </li>
+													</ul>
+												
+												<h4>Data Modeling & Relationships</h4>
+												<p>Built a structured Power BI data model using Fact and Dimension tables. </p>
+												<h5>Model Enhancements Included:</h5>
+													<li>Defining Primary/Key columns </li>
+													<li>Creating relationships between entities </li>
+													<li>Validating: </li>
+													<ul>
+														<li>Cardinality </li>
+														<li>Cross-filter direction </li>
+													</ul>
+													<li>Configuring data categories: </li>
+													<ul>
+														<li>URLs </li>
+														<li>Geographic fields </li>
+													</ul>
+													<li>Formatting measures and attributes appropriately </li>
+													<li>Adjusting summarization behavior for analytical accuracy </li>
+													<p> </p>
+													<p>Resolved modeling challenges related to: </p>
+													<li>Multiple date fields </li>
+													<li>Calendar relationships </li>
+													<li>Different business contexts for dates </li>
+													<ul>
+														<li>Host registration dates </li>
+														<li>Booking dates </li>
+													</ul>
+													
+													<h4>Cross Validation & Data Reliability</h4>
+												<p>Performed extensive cross-validation between: </p>
+													<li>Raw CSV/Excel data </li>
+													<li>Power BI model outputs </li>
+												<p> </p>	
+												<p>Validation checks included: </p>
+													<li>Record counts </li>
+													<li>Sums </li>
+													<li>Averages </li>
+													<li>Min/Max values </li>
+												<p> </p>	
+												<p>Used Excel formulas such as: </p>
+													<li>COUNT </li>
+													<li>SUM </li>
+													<li>AVERAGE </li>
+													<li>MIN/MAX </li>
+												<p> </p>	
+												<p>Compared results against Power BI visuals and measures to verify consistency and reliability. </p>
+												<p>Additional validation included: </p>
+													<li>Identifying transformation errors </li>
+													<li>Detecting incorrect null handling </li>
+													<li>Validating merges and filters  </li>
+													<li>Ensuring raw data fidelity </li>
+												<p> </p>
+												<p>This process ensured the final analytical model was trustworthy and suitable for reporting and dashboard creation. </p>
+													
+
+
+												<h4>Dashboard Design & User Experience</h4>
+												<p>Designed the report using a clean, executive-friendly layout focused on storytelling and usability. </p>
+												<h5>Key Design Elements</h5>
+													<li>High-resolution report pages (1920×1080) </li>
+													<li>Airbnb-inspired color palette </li>
+													<li>Consistent typography and spacing </li>
+													<li>KPI cards positioned at the top of each page </li>
+													<li>Interactive slicers for: </li>
+													<ul>
+														<li>Area </li>
+														<li>Room Type </li>
+														<li>Price </li>
+														<li>Host </li>
+													</ul>
+													<li>Slicer synchronization across report pages </li>
+													<li>Conditional formatting and layout optimization </li>
+													<li>Visual interaction management to avoid unnecessary cross-filtering issues </li>
+													<p> </p>
+													<h4>DAX Calculations & Business Metrics</h4>
+												<p>Created multiple DAX calculated columns and measures. </p>
+												<h5>Calculated Columns</h5>
+												<p>Examples included: </p>
+													<li>Price category segmentation </li>
+													<li>Quality/rating categories </li>
+												<p> </p>	
+												<h5>Measures</h5>
+												<p>Developed analytical KPIs such as: </p>
+													<li>Total listings </li>
+													<li>Total bookings </li>
+													<li>Total reviews </li>
+													<li>Average rental price </li>
+													<li>Average stay duration </li>
+													<li>Adjusted price trends </li>
+													<li>Year-over-year price comparisons </li>
+													<li>Host contribution metrics </li>
+													<p> </p>
+													<h4>Report Pages & Analysis</h4>													
+												<h5>1. Overview Dashboard</h5>
+												<p>Created an executive summary page displaying: </p>
+													<li>Total listings </li>
+													<li>Total hosts </li>
+													<li>Total bookings </li>
+													<li>Total reviews </li>
+													<li>Average rental price </li>
+													<li>High-level trends and KPIs </li>
+												<p>Focused on providing a fast and intuitive business overview. </p>
+												<p> </p>
+												<h5>2. Host Analysis</h5>
+												<p>Analyzed: </p>
+													<li>Top 10 hosts by listings </li>
+													<li>Top 10 hosts by review scores </li>
+													<li>Host contribution to the platform</li>
+													<li>Host engagement and pricing behavior </li>
+												<p>Designed the page to resemble a “host profile” experience.  </p>
+												<p> </p>
+												<h5>3. Property Analysis</h5>
+												<p>Analyzed: </p>
+													<li>Room/property types </li>
+													<li>Average rental prices </li>
+													<li>Geographic distribution</li>
+													<li>Review performance </li>
+													<li>Property popularity and pricing relationships </li>
+												<p>Included interactive maps and property-focused visuals.  </p>
+												<p> </p>
+												<h5>4. Booking Analysis</h5>
+												<p>Analyzed: </p>
+													<li>Booking trends by month/year/quarter </li>
+													<li>Average stay duration </li>
+													<li>Seasonal demand</li>
+													<li>Adjusted pricing trends </li>
+													<li>Booking performance by location and host </li>
+												<p>Included detailed booking tables for operational analysis.  </p>
+												<p> </p>
+												<h4>Business Insights & Findings</h4>													
+												<p>The dashboard enabled the identification of multiple strategic insights, including: </p>
+													<li>High-demand locations and booking periods </li>
+													<li>Top-performing hosts and premium properties </li>
+													<li>Pricing behavior across property categories </li>
+													<li>Relationships between review scores and pricing </li>
+													<li>Seasonal booking trends </li>
+													<li>Amenity-driven property performance </li>
+													<li>Opportunities for pricing optimization and business growth </li>
+												<p> </p>										
+												
+												<h3>The Outcome:</h3>
+									<p>This project resulted in a fully interactive and 
+									business-ready Power BI analytical solution combining:</p>
+								
+													<li>Data preparation </li>
+													<li>Data cleaning</li>
+													<li>Transformation</li>
+													<li>Data modeling</li>	
+													<li>Validation</li>
+													<li>Dashboard development</li>	
+													<li>Business storytelling</li>	
+													<p> </p>
+									<p>The final solution successfully:</p>
+								
+													<li>Transformed raw Airbnb data into a reliable analytical model </li>
+													<li>Applied Data Warehousing and Business Intelligence principles</li>
+													<li>Delivered interactive dashboards for business stakeholders</li>
+													<li>Improved data quality and reporting reliability</li>	
+													<li>Enabled strategic business analysis through KPIs and trends</li>
+													<li>Created scalable foundations for future reporting and analytics initiatives</li>
+													<p> </p>
+									<p>The project demonstrates 
+									practical experience in:</p>
+								
+													<li>Power BI </li>
+													<li>Power Query</li>
+													<li>DAX</li>
+													<li>Data Cleaning & Transformation</li>	
+													<li>Data Modeling</li>
+													<li>Fact & Dimension Architecture</li>
+													<li>Cross Validation</li>
+													<li>Business Intelligence</li>
+													<li>Dashboard Development</li>
+													<li>Data Visualization & Storytelling</li>
+													<li>KPI Development</li>
+													<li>Analytical Thinking</li>
+													<p> </p>
+									<p>Overall, this project showcases the ability to build 
+									an end-to-end Business Intelligence solution similar to what a professional Data Analyst or BI Developer would create in a real business environment.</p>									
+
+									<h4>Tools & Technologies</h4>
+													<li>Microsoft Power BI</li>
+													<li>Power Query</li>	
+													<li>DAX</li>	
+													<li>Data Modeling</li>
+													<li>Data Cleaning & Transformation/li>
+													<li>Business Intelligence Reporting</li>
+													<li>Interactive Dashboards</li>
+													<li>SQL-based Data Sources</li>
+													<li>Excel (Cross Validation)</li>
+													<li>Fact & Dimension Modeling</li>
+													<li>Time Intelligence Analysis</li>
+												<p></p>												
+								<ul class="actions">
+									     <li><a href="https://github.com/VagiaXev/airbnb-dashboard-project-power-bi" class="button next">See Code Here</a></li>
+										 <li><a href="https://github.com/VagiaXev/airbnb-dashboard-project-power-bi/blob/main/Airbnb_Dashboard_Insights.pptx" class="button next"> See Insights Here</a></li>
+								     </ul>
+								</div>
+							</section>
+					</div>			
+
+	<!-- Footer -->
+		<footer id="footer">
+				<div class="inner">
+					<ul class="icons">
+						<li><a  href="https://github.com/VagiaXev" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+						<li><a  href="https://www.linkedin.com/in/vagia-xevgeni/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a  href="mailto:vagiaxevgeni@outlook.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
+					</ul>
+					<ul class="copyright">
+						<li>&copy; Porfolio</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+		</footer>
+
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

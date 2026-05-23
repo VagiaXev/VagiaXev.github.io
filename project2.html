@@ -1,0 +1,206 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Data Analytics Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="index.html" class="logo"><strong>DATA ANALYTICS</strong> <span>PORTFOLIO</span></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="#one">About Me</a></li>
+							<li><a href="#two">Projects</a></li>
+							<li><a href="#footer">Contact</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main" class="alt">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h1>Project 2: SQL Data Analysis </h1>
+										<h2>Building and Exploring an Airbnb SQL Database for Data Understanding</h2>
+									</header>
+								
+									<span class="image main">
+									<img src="images/sql_data_analysis.jpg" alt="Temp Text" width="350" height="500" /></span>
+									
+									<p></p>
+								
+									<h3>The Problem/Opportunity:</h3>
+									<p>New team members often struggle to understand complex datasets, 
+									especially when data is stored in raw formats such as CSV files without clear structure or documentation. 
+									This creates delays in onboarding and limits the ability to quickly extract business insights.</p>
+									
+									<p>This project focuses on transforming raw Airbnb data into a structured SQL database 
+									and using it as a learning and exploration tool. The goal was to:</p>
+									
+									<ul>
+										<li>Build a clean and structured database from raw CSV files</li>
+										<li>Ensure data quality through cleaning, deduplication, and constraints</li>
+										<li>Help a new team member understand the dataset through guided SQL queries</li>
+										<li>Practice fundamental SQL skills while extracting meaningful business insights</li>
+									</ul>
+									
+									<p>The key stakeholders include:</p>
+									
+									<ul>
+										<li>New team members (data understanding & SQL learning)</li>
+										<li>Data teams (data quality & structure)</li>
+										<li>Business stakeholders (basic operational insights)</li>
+									</ul>
+								
+									<h4></h4>
+									<p></p>
+								
+									<h4></h4>
+									<p></p>
+						
+								    <h4> Key Insights: </h4>
+											
+												<h4>Database Setup & Data Preparation</h4>
+												<ul>
+													<li>Created a dedicated database (Greek Airbnb) with proper collation settings (Greek_CI_AI) to support Greek text </li>
+													<li>Imported datasets (listings, calendar, reviews) into SQL Server </li>
+													<li>Standardized column data types based on the data dictionary </li>
+													<li>Adjusted data types (e.g., converting flags to varchar(3)) to improve readability </li>
+													<li>Cleaned the data by: </li>
+													<ul>
+													<li>Identifying and removing duplicate records using ROW_NUMBER() and CTEs </li>
+													<li>Converting boolean fields (t/f) into more interpretable values (Yes/No) </li>
+													</ul>											
+												</ul>	
+												
+												<h4>Data Integrity & Constraints</h4>
+												<ul>
+													<li>Defined Primary Keys where applicable to ensure unique identification </li>
+													<li>Established Foreign Key relationships between tables (e.g., listings with reviews and calendar) </li>
+													<li>Applied NULL/NOT NULL constraints based on actual data conditions </li>
+													<li>Ensured overall data consistency and reliability for querying </li>									
+												</ul>	
+												
+												<h4>SQL Analysis & Business Exploration</h4>
+												<p>Developed a series of SQL queries 
+												to help explore and understand the dataset:</p>
+												<h5>Supply & Activity Metrics</h5>
+												<ul>
+													<li>Total listings, reviews, and bookings </li>
+													<li>Number of unique hosts </li>								
+												</ul>	
+												
+												<h5>Geographical Insights</h5>
+												<ul>
+													<li>Unique neighborhoods and listing distribution by area </li>
+													<li>Percentage of listings per neighborhood using subqueries </li>								
+												</ul>	
+												
+												<h5>Host Analysis</h5>
+												<ul>
+													<li>Comparison between superhosts and non-superhosts </li>
+													<li>Listings count per host (including host names) </li>		
+													<li>Hosts with profile pictures </li>													
+												</ul>	
+												
+												<h5>Pricing Analysis</h5>
+												<ul>
+													<li>Listings within specific price ranges (e.g., 0–100€) </li>
+													<li>Average price per neighborhood </li>		
+													<li>High-value areas (>200€/night) </li>	
+													<li>Property types with the highest average price </li>													
+												</ul>	
+												
+												<h5>Demand & Engagement</h5>
+												<ul>
+													<li>Bookings per property type (based on availability data) </li>
+													<li>Most reviewed room types </li>		
+													<li>Listings with no reviews (potential gaps in engagement) </li>													
+												</ul>	
+												
+												<h5>Custom Filtering</h5>
+												<ul>
+													<li>Listings by location patterns (e.g., neighborhoods starting with specific letters) </li>													
+												</ul>
+												<h3>The Outcome:</h3>
+									<p>This project resulted in a fully structured SQL database and a comprehensive 
+									set of queries designed to both explore the data and support learning.</p>
+												<ul>
+													<li>Transformed raw CSV files into a relational database </li>
+													<li>Ensured data quality and consistency through cleaning and constraints</li>
+													<li>Created practical SQL queries that answer real business questions</li>
+													<li>Built a resource that supports onboarding and SQL skill development</li>	
+												</ul>				
+												 <ul>
+													<li>The final solution enables:</li>
+													<ul>
+													<li>Faster understanding of Airbnb data for new team members</li>
+													<li>Hands-on SQL practice with real-world datasets</li>
+													<li>Foundational insights into listings, pricing, and demand patterns</li>
+												</ul>	
+												</ul>		
+									<p>Overall, this project demonstrates the ability to combine data engineering basics (data preparation & modeling) 
+									with analytical thinking (SQL querying & insights generation).</p>
+
+									<h4>Tools & Technologies</h4
+									
+												</ul>
+													<li>SQL Server Management Studio (SSMS)</li>
+													<li>SQL (data cleaning, transformation, querying)</li>	
+													<li>CSV data sources</li>	
+												</ul>		
+												<p></p>												
+									
+								<ul class="actions">
+									     <li><a href="https://github.com/VagiaXev/airbnb-sql-data-analysis" class="button next">See Code Here</a></li>
+										 <li><a href="https://github.com/VagiaXev/airbnb-sql-data-analysis/tree/main/presentation" class="button next"> See Insights Here</a></li>
+								     </ul>
+								</div>
+							</section>
+					</div>			
+
+	<!-- Footer -->
+		<footer id="footer">
+				<div class="inner">
+					<ul class="icons">
+						<li><a  href="https://github.com/VagiaXev" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+						<li><a  href="https://www.linkedin.com/in/vagia-xevgeni/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a  href="mailto:vagiaxevgeni@outlook.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
+					</ul>
+					<ul class="copyright">
+						<li>&copy; Porfolio</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+		</footer>
+
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
